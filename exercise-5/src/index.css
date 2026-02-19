@@ -1,0 +1,25 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    align-items: center;
+    color: white;
+    flex-wrap: wrap;
+
+}
+
+.container img {
+    width: 250px;
+    height: 250px;
+}
+
+.card {
+    background: black;
+    padding: 2em;
+    margin: 1em;
+    border-radius: 15px;
+}
